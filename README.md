@@ -22,3 +22,7 @@ This repository contains the Python code used to generate the figures presented 
 This project was completed as part of the MSci Mathematics programme at the University of Bristol.
 
 I would like to thank my dissertation supervisor, **Dr Mathieu Gerber**, for his guidance and support throughout this project.
+
+## Copyright
+
+© 2026 Kateryna Chorna. All rights reserved.
